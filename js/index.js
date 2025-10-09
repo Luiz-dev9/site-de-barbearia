@@ -1,3 +1,5 @@
+
+
 //funçao de Abrir ou fecha o menu (usado no mobile)
 function toggleMenu() {
   const menu = document.getElementById("navMenu");
@@ -40,3 +42,28 @@ const swiper = new Swiper(".mySwiper", {
     clickable: true,
   },
 });
+
+const depoimentos = {
+  comentario: "O melhor barbeiro da região",
+  estrelas: "⭐⭐⭐⭐⭐",
+  nome: "luiz fernano",
+  tempo: "há 2anos"
+}
+
+let index = 0;
+
+  function mostrarDepoimento() {
+    const dep = depoimentos[index];
+    document.getElementById("comentario").textContent = `"${dep.comentario}"`;
+    document.getElementById("estrelas").textContent = dep.estrelas;
+    document.getElementById("nome").textContent = dep.nome;
+    document.getElementById("tempo").textContent = dep.tempo;
+
+    index = (index + 1) % depoimentos.length; // Vai para o próximo
+  }
+
+  // Mostrar o primeiro
+  mostrarDepoimento();
+
+  // Trocar a cada 5 segundos
+  setInterval(mostrarDepoimento, 5000);

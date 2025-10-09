@@ -17,6 +17,18 @@ body {
   padding: 0 20px;
 }
 
+.cabeca{
+  background-color: #FFD700;
+  color: #000;
+  font-weight: bold;
+  padding: 10px;
+  font-size: 1.4rem;
+}
+
+.cabeca h1{
+  color: #000;
+}
+
 .header-container {
   position: fixed;
   top: 0;
@@ -456,15 +468,20 @@ main {
   color: #FFD700;
   border-bottom: 2px solid #fff200;
   font: mormal;
+  transition: all 1s;
 }
 
 .perfil a:hover{
-  color: #f7eb0a;
+  color: black;
+  background-color: #FFD700;
+  padding: 7px;
+  border-radius: 10px;
 }
 
 .footer-links a:hover {
   color: #000000;
   background-color: #fff200;
+  border: 2px solid black;
   padding: 7px 7px;
   border-radius: 10px;
 }
@@ -501,6 +518,60 @@ main {
   box-shadow: 0 0 15px rgba(255, 242, 0, 0.3);
 }
 
+form{
+  border: 2px solid #fff200;
+  margin: 0px auto;
+  margin-top: 50px;
+  padding: 10px;
+  width: 500px;
+  border-radius: 7px;
+}
+
+form h3{
+  text-align: left;
+  margin: 10px 10px 10px 10px;
+}
+
+input, label{
+  display: flex;
+  width: 95%;
+  padding: 8px;
+  border-radius: 6px;
+
+}
+
+form h2{
+  text-align: center;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-top: 10px;
+margin-bottom: 30px;
+}
+
+select{
+  padding: 3px;
+  border-radius: 4px;
+  background-color: #FFD700;
+  margin: 10px;
+}
+
+form button{
+  background-color: #FFD700;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  width: 95%;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 22px;
+  margin-top: 10px;
+  transition: all 1s;
+}
+
+button:hover{
+  background-color: #111;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+}
 @media (max-width: 768px) {
   .hero-content {
     flex-direction: column;
@@ -519,6 +590,7 @@ main {
     height: 100vh;
     width: 70%;
     background: #000;
+    border: 2px solid #fff200;
     padding: 60px 20px;
     transform: translateX(100%);
     transition: transform 0.3s ease-in-out;

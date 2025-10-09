@@ -39,7 +39,8 @@
             <h1>Estilo e atitude no seu corte</h1>
             <p>Transformamos seu visual com qualidade e atendimento personalizado.</p>
             <div class="hero-buttons">
-              <a href="https://wa.me/558188577475" class="btn-agende" data-aos="zoom-in">Agendar agora</a>
+              <!--https://wa.me/558188577475-->
+              <a href="./form.html" class="btn-agende" data-aos="zoom-in">Agendar agora</a>
               <a href="#cortes2" class="btn-servicos" data-aos="zoom-in" data-aos-delay="200">Ver serviços</a>
             </div>
           </div>
@@ -96,68 +97,20 @@
 
     </div>
   </section>
+<section class="depoimentos" id="depoimentos">
+  <div class="container">
+    <h2>O que dizem nossos clientes</h2>
 
-  <section class="depoimentos" id="depoimentos">
-    <div class="container">
-      <h2 data-aos="fade-up">O que dizem nossos clientes</h2>
-      <div class="swiper mySwiper" data-aos="zoom-in">
-        <div class="swiper-wrapper">
-          <div class="swiper-slide">
-            <div class="depoimento-card">
-              <p class="comentario">"Sempre saio satisfeito! O corte é perfeito e o atendimento excelente."</p>
-              <div class="estrelas">★★★★★</div>
-              <div class="cliente-info">
-                <div>
-                  <strong>João Pedro</strong>
-                  <span>Cliente há 3 anos</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="depoimento-card">
-              <p class="comentario">"Ambiente top e profissionais de primeira! Recomendo demais."</p>
-              <div class="estrelas">★★★★★</div>
-              <div class="cliente-info">
-                <div>
-                  <strong>Lucas Silva</strong>
-                  <span>Cliente há 1 ano</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="depoimento-card">
-              <p class="comentario">"Sempre saio com um estilo novo"</p>
-              <div class="estrelas">★★★★★</div>
-              <div class="cliente-info">
-                <div>
-                  <strong>Luiz Fernando</strong>
-                  <span>Cliente há 4 anos</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="depoimento-card">
-              <p class="comentario">"O melhor barbeiro da região. Corto com Bruno há anos e ele nunca me decepcionou."</p>
-              <div class="estrelas">★★★★★</div>
-              <div class="cliente-info">
-                <div>
-                  <strong>Adriano</strong>
-                  <span>Cliente há 1 anos</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="swiper-pagination"></div>
+    <div class="depoimento-card" id="card">
+      <p class="comentario" id="comentario"></p>
+      <div class="estrelas" id="estrelas"></div>
+      <div class="cliente-info">
+        <strong id="nome"></strong>
+        <span id="tempo"></span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <section id="localizacao">
     <h3>Nossa localização</h3>
@@ -189,7 +142,7 @@
         <a href="#contato">Contato</a>
       </div>
 
-      <div class="perfil">
+      <div class="perfil" data-aos="fade-up" data-aos-delay="200">
         <p>Instagram: <a href="https://www.instagram.com/brunno__cortes/">@Bruno_cortes</a></p>
         <p>CEO: <a href="https://www.instagram.com/brunno____sillva/">@brunno____sillva</a></p>
       </div>

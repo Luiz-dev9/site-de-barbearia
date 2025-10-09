@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia bruno cortes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabeca">
+         
+      <h1>Bruno Cortes</h1>
+    </header>
+
+    <form id="cadastro">
+
+        <h2>Cadastra</h2>
+
+        <h3>dados do cliente</h3>
+
+        <label for="nome">nome:</label>
+        <input id="nome" type="text" placeholder="digite seu nome" required>
+        
+        <label for="email">email</label>
+        <input id="email" type="email" placeholder="digite seu email" required>
+        
+        <label for="telefone">telefone:</label>
+        <input id="telefone" type="tel" placeholder="digite seu telefone" required>
+        
+        <h3>dados de Agendamento</h3>
+        <label for="data"></label>
+        <input id="data" type="date" placeholder="informe a data " required>
+
+        <label for="hora">hora:</label>
+        <input id="horario" type="number" placeholder="digite seu nome" required>
+        
+        <select  id="servico" required>
+            <option value="" disabled selected>Selecione</option>
+            <option value="degarde">degrade</option>
+            <option value="low fade">low fade</option>
+            <option value="mullet">mullet</option>
+            <option value="outro">outro</option>
+        </select>
+
+        <button type="submit">Agenda corte</button>
+    </form>
+    <script src="./js/form.js"></script>
+</body>
+</html>
